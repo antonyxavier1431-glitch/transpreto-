@@ -1,0 +1,165 @@
+01|Logística e cadeia de suprimentos|Fornecedor > Abastecimento > Operação > Distribuição > Cliente
+Logística empresarial|Planeja e controla o fluxo e a armazenagem de materiais e informações, da origem ao consumo.|Uma distribuidora sincroniza entregas para evitar faltas sem aumentar estoques.|Logística não se limita ao transporte.
+SCM|Coordena organizações e processos de ponta a ponta, incluindo fornecedores, produção, distribuição e clientes.|Compartilhar previsão de demanda com fornecedores reduz rupturas.|SCM é mais abrangente que logística interna.
+Logística integrada|Coordena compras, estoque, transporte e armazenagem visando ao custo total e nível de serviço.|Frete mais rápido pode reduzir o estoque necessário.|O menor custo de um setor nem sempre minimiza o custo total.
+Fluxos|O fluxo físico move bens; o informacional transmite pedidos e previsões; o financeiro registra pagamentos.|O pedido eletrônico antecede a expedição física.|Informação pode circular nos dois sentidos.
+Efeito chicote|Variações pequenas na demanda final podem provocar oscilações maiores nos pedidos a montante.|Varejistas compram em excesso após uma promoção.|Compartilhar dados de venda reduz distorções.
+Logística verde|Busca diminuir impactos ambientais de toda a operação logística.|Otimizar rotas e combinar cargas reduz consumo de combustível.|Não se restringe à reciclagem.
+Logística reversa|Organiza retorno de produtos e materiais para recuperação, reutilização ou destinação apropriada.|Embalagens retornáveis voltam ao centro de distribuição.|Retorno pós-venda difere do pós-consumo.
+Rastreabilidade|Identifica localização, histórico e movimentação dos itens ao longo do fluxo.|Um lote defeituoso é localizado pelo código registrado.|Rastrear não significa necessariamente controlar estoque em tempo real.
+IoT e RFID|Sensores conectados transmitem dados; RFID identifica etiquetas por radiofrequência.|Sensores monitoram temperatura de uma carga e etiquetas identificam volumes.|RFID pode dispensar leitura óptica direta.
+Indicadores logísticos|OTIF mede pedidos entregues no prazo e completos; lead time mede tempo decorrido.|90 pedidos completos no prazo em 100 representam OTIF de 90%.|Prazo sozinho não basta para OTIF.
+02|Transportes e modais|Origem > Coleta > Terminal > Transporte > Destino
+Rodoviário|Flexível e capilar, adequado à entrega porta a porta e trechos curtos ou médios.|Um caminhão entrega peças diretamente à fábrica.|Flexibilidade não implica menor custo em longas distâncias.
+Ferroviário|Adequado a grandes volumes, especialmente granéis em distâncias extensas.|Um trem transporta minério até o porto.|Depende de malha e terminais.
+Aquaviário|Possui alta capacidade de carga e costuma ter menor custo unitário em grandes volumes.|Um navio transporta combustíveis entre portos.|É condicionado por vias navegáveis, portos e tempo.
+Aéreo|Rapidez elevada e custo geralmente alto, útil para cargas urgentes e valiosas.|Uma peça crítica é levada por avião para reduzir paralisação.|Não é o modal típico para granéis pesados.
+Dutoviário|Transporta fluidos e outros materiais compatíveis por dutos, com fluxo contínuo e alto investimento fixo.|Um oleoduto transfere derivados entre instalações.|Baixa flexibilidade de itinerário.
+Intermodalidade|Utiliza mais de um modal, com contratos de transporte separados na distinção didática usual.|Uma carga segue por caminhão e depois por ferrovia com contratações distintas.|Trocar o modal não basta para caracterizar contrato multimodal.
+Multimodalidade|Combina dois ou mais modais sob contrato único e responsabilidade do operador multimodal.|Um operador assume o percurso rodoviário e aquaviário contratado.|A responsabilidade integrada é o ponto central.
+Regulação|ANTT atua no transporte terrestre federal; ANTAQ no aquaviário; ANAC na aviação civil; ANP regula atividades de petróleo e derivados dentro de sua competência.|Uma operação portuária e uma atividade de transporte de petróleo podem envolver autoridades distintas.|Não confunda a competência das agências.
+Custo total|A escolha de modal considera frete, prazo, risco, estoque, capacidade e acesso.|Uma remessa aérea cara evita perda por parada industrial.|Julgar só pelo frete pode levar a escolha ruim.
+Segurança de cargas|Acondicionamento, amarração, documentação e controles conforme a natureza da carga reduzem riscos.|Produtos perigosos exigem procedimentos e requisitos específicos.|Embalagem não substitui requisitos legais de transporte.
+03|Gestão de estoques|Demanda > Consumo > Ponto de pedido > Reposição > Estoque
+Tipos de estoques|Matéria-prima entra na produção; produto em processo ainda está sendo transformado; acabado está pronto; MRO apoia manutenção e operação.|Uma bomba sobressalente é material de manutenção.|Não confunda material de consumo com produto acabado.
+Estoque de segurança|Reserva para absorver variações de consumo ou reposição.|Uma empresa mantém 40 peças adicionais para atrasos.|Não é estoque destinado necessariamente ao consumo normal.
+Ponto de pedido|PP = demanda média durante o lead time + estoque de segurança, no modelo simples.|Consumo de 20/dia, prazo de 5 dias e segurança de 30: PP = 130.|Use unidades de tempo compatíveis.
+Lote econômico|LEC = raiz de (2 D S / H), com demanda anual D, custo por pedido S e custo anual de manutenção unitário H.|D=1000, S=20, H=4: LEC=100 unidades.|O modelo clássico pressupõe demanda estável e reposição sem ruptura.
+Giro|Giro = consumo ou custo das vendas no período dividido pelo estoque médio na mesma unidade.|Consumo anual de 1200 e estoque médio de 200: giro=6 vezes/ano.|Não divida receita pelo estoque a custo sem ajustar a base.
+Cobertura|Cobertura = estoque disponível / consumo médio por unidade de tempo.|300 peças e consumo de 15/dia: cobertura de 20 dias.|Cobertura é tempo, giro é frequência.
+Curva ABC|Ordena itens por relevância, frequentemente valor anual de consumo = quantidade anual x custo unitário.|100 peças a R$ 80 representam R$ 8 mil de consumo anual.|A classe A não é necessariamente a maior em quantidade.
+Política de reposição|Revisão contínua monitora posição de estoque; revisão periódica verifica em intervalos definidos.|Uma loja emite pedido quando a posição atinge o PP.|Revisão periódica não é sinônimo de lote fixo.
+Nível de serviço|Pode medir probabilidade de não faltar em um ciclo ou fração da demanda atendida, conforme definição.|Atender 95 de 100 unidades pedidas dá fill rate de 95%.|Não confunda métricas distintas de serviço.
+Automação|ERP integra dados; WMS gerencia operações de armazém; códigos e RFID apoiam identificação.|Inventário cíclico confronta sistema com contagem física.|Automatizar não elimina divergências nem conferência.
+04|Armazenagem, manuseio e embalagem|Receber > Conferir > Guardar > Separar > Expedir
+Armazéns|Centros de distribuição consolidam e redistribuem; almoxarifados atendem consumo interno; depósitos guardam bens.|Um almoxarifado entrega ferramentas à manutenção.|Armazenagem não é apenas estocagem estática.
+Recebimento|Confere quantidade, condição, documentação e conformidade com pedido.|Uma entrega de 98 peças para pedido de 100 gera divergência registrada.|Nota fiscal não comprova sozinha conformidade física.
+Layout|Arranjo espacial deve reduzir deslocamento, preservar segurança e facilitar fluxo.|Itens de alto giro ficam próximos à área de separação quando adequado.|Maximizar ocupação não deve bloquear corredores.
+Endereçamento|Atribui localização identificável, fixa ou dinâmica, aos materiais.|Rua B, estante 4, nível 2 identifica uma posição.|Endereço dinâmico exige controle atualizado.
+FIFO e FEFO|FIFO prioriza entrada mais antiga; FEFO prioriza vencimento mais próximo.|Um produto recebido ontem vence antes de outro recebido semana passada: FEFO seleciona o primeiro.|FIFO não garante menor validade restante.
+Picking e cross docking|Picking separa pedidos; cross docking transfere recebimentos para expedição com pouca ou nenhuma armazenagem.|Mercadoria chega e segue rapidamente para veículos de distribuição.|Cross docking não é armazenagem prolongada.
+Movimentação|Empilhadeiras, paleteiras, transportadores e pontes rolantes têm usos específicos conforme carga e ambiente.|Uma ponte rolante movimenta peças pesadas em área industrial.|Escolher equipamento depende de capacidade e condições.
+Automação|AGV geralmente segue rotas definidas; AMR navega com maior autonomia; AS/RS automatiza armazenagem e recuperação.|Um sistema automático retira caixas de posições altas.|Automação não dispensa planejamento de segurança.
+Embalagem|Primária envolve produto; secundária agrupa unidades; terciária facilita transporte e movimentação.|Frasco, caixa de frascos e pallet embalado são níveis distintos.|Embalagem protege, informa e facilita manuseio.
+Unitização|Agrupa volumes em uma unidade de movimentação, como pallet ou contêiner.|Dez caixas são fixadas a um pallet para transporte.|Unitizar não significa misturar produtos incompatíveis; considere reutilização e proteção.
+05|Compras e suprimentos|Necessidade > Requisição > Seleção > Pedido > Recebimento
+Gestão de compras|Obtém bens e serviços na quantidade, qualidade, prazo e custo total adequados.|Comprador avalia preço e confiabilidade de válvulas.|Menor preço não garante melhor aquisição.
+Planejamento|Identifica demanda, especificações, disponibilidade e cronograma.|Prever parada de manutenção permite comprar peças antes da urgência.|Planejamento antecede cotação.
+Orçamento|Estima e limita recursos necessários, acompanhando desvios.|Uma aquisição planejada em R$ 50 mil custa R$ 55 mil: desvio de R$ 5 mil.|Orçamento não é autorização automática de compra.
+Modalidades de compras|Compras podem ser centralizadas, descentralizadas, programadas ou emergenciais conforme contexto.|Uma matriz consolida pedidos de filiais para negociar escala.|Centralização pode reduzir autonomia local.
+Fornecedores|Seleção considera capacidade técnica, qualidade, prazo, integridade e custo.|Um fornecedor barato com atrasos recorrentes pode ser inadequado.|Avaliação inicial e acompanhamento são etapas diferentes.
+Cotação|Coleta propostas comparáveis com especificações e condições equivalentes.|Duas ofertas diferem em prazo, garantia e frete; compare custo total.|Não compare apenas valores nominais sem condições.
+Negociação|Busca acordo viável sobre condições comerciais, prazo, qualidade e riscos.|Comprador negocia entrega parcelada e garantia.|Negociação não equivale a aceitar qualquer desconto.
+TCO|Custo total de propriedade considera aquisição, operação, manutenção e descarte.|Equipamento de R$ 10 mil com manutenção de R$ 8 mil custa mais que outro de R$ 12 mil e manutenção de R$ 2 mil.|Preço inicial é só uma parcela.
+Segregação de funções|Distribui solicitação, aprovação, compra, recebimento e pagamento para reduzir conflito e fraude.|Quem recebe o material não autoriza sozinho o pagamento.|Controle interno não é mera burocracia.
+Indicadores|Avaliam pontualidade, qualidade, economia, prazo e confiabilidade do suprimento.|92 entregas pontuais de 100 correspondem a 92%.|Indicadores devem ter denominador e período definidos.
+06|Licitações e contratos|Planejar > Selecionar > Contratar > Fiscalizar > Encerrar
+Regimes jurídicos|A Lei 13.303 rege licitações de estatais; a Lei 14.133 rege principalmente administrações diretas, autárquicas e fundacionais, com ressalvas legais.|Uma estatal como a Transpetro utiliza seu regime próprio.|Não aplique automaticamente as modalidades da 14.133 a uma estatal.
+Lei 13.303 art. 28|Regra geral de licitação para contratações abrangidas, ressalvadas hipóteses legais, inclusive situações do parágrafo 3.|Uma estatal contrata serviço comum mediante procedimento competitivo quando não há exceção aplicável.|Dispensa não é liberdade para ignorar justificativa.
+Dispensa e inexigibilidade|Na dispensa a lei permite contratação direta; na inexigibilidade há inviabilidade de competição. Na Lei 13.303, arts. 29 e 30.|Fornecedor exclusivo comprovado pode caracterizar inviabilidade de competição.|Contratação direta não significa ausência de processo.
+Princípios e julgamento|Art. 31 da 13.303 orienta seleção vantajosa, isonomia, competitividade e prevenção de sobrepreço; art. 54 trata de critérios de julgamento.|Uma proposta pode ser avaliada por técnica e preço quando cabível.|Menor preço não é o único critério.
+Rito da estatal|Art. 51 prevê preparação, divulgação, propostas/lances, julgamento, verificação, habilitação, recursos, adjudicação e homologação; admite inversão de habilitação nas condições legais.|Análise de habilitação pode ocorrer antes das propostas se previsto e justificado.|Não confunda rito com lista de modalidades.
+Contratos da estatal|Arts. 68 a 80 tratam do vínculo contratual, cláusulas, garantias, duração e alterações, entre outros pontos; art. 81 disciplina alterações por acordo.|Escopo alterado exige formalização e fundamento.|Estatal não possui automaticamente as prerrogativas unilaterais da administração direta.
+Lei 14.133|Art. 28 lista pregão, concorrência, concurso, leilão e diálogo competitivo; arts. 74 e 75 tratam de inexigibilidade e dispensa.|Pregão é adequado a bens e serviços comuns nos termos legais.|Tomada de preços e convite não são modalidades da nova lei.
+Fiscalização|Acompanha execução, qualidade, prazo, evidências, não conformidades e comunicação formal.|Fiscal registra atraso e encaminha ao gestor para providências.|Fiscalizar não é alterar informalmente o contrato.
+Riscos e aditivos|Matriz de riscos aloca responsabilidades; aditivo formaliza mudanças legalmente permitidas; apostila registra situações que não caracterizam alteração contratual, quando cabível.|Reajuste previsto pode ser apostilado conforme regime aplicável.|Aditivo não pode servir para desfigurar o objeto.
+Encerramento e sanções|Recebimento, aceite, verificação de pendências e arquivo encerram o ciclo; sanções exigem fundamento e contraditório.|Entrega defeituosa é documentada antes de eventual penalidade.|Contrato digital não dispensa integridade, autenticidade e controle de versões.
+07|Matemática financeira|Capital > Taxa e prazo > Juros > Montante
+Porcentagem|p% = p/100; aplique ao valor-base correto.|15% de 800 = 120.|Percentual não é valor absoluto.
+Variação percentual|Variação = (final - inicial)/inicial x 100%.|De 200 para 250: aumento de 25%.|Divida pelo valor inicial.
+Percentuais sucessivos|Multiplique fatores de variação, não some taxas indiscriminadamente.|Aumento de 20% e queda de 20%: 1,2 x 0,8 = 0,96, queda de 4%.|Aumentar e reduzir pelo mesmo percentual não se anulam.
+Juros simples|J = C i n; M = C(1+i n).|C=1000, i=2% ao mês, n=5: J=100 e M=1100.|Juros incidem sempre sobre o capital inicial.
+Juros compostos|M = C(1+i)^n; J = M-C.|1000 a 10% por dois períodos: M=1210 e J=210.|Não multiplique simplesmente a taxa pelo prazo.
+Taxas equivalentes|Em compostos, fator anual = (1+taxa mensal)^12.|10% ao mês por dois meses equivale a 21% no bimestre.|Taxa proporcional de 20% difere da equivalente.
+Desconto comercial simples|D = N d n; valor atual = N-D.|Título de 1000, desconto de 2% por 3 meses: D=60 e atual=940.|Base é o valor nominal futuro.
+Desconto racional simples|A = N/(1+i n); D=N-A.|N=1100, i=10%, n=1: A=1000 e D=100.|Base dos juros é o valor atual.
+Valor presente composto|VP = VF/(1+i)^n.|Receber 1210 em dois períodos a 10% equivale a 1000 hoje.|Descapitalizar é dividir pelo fator.
+Prazo e taxa|Isole a variável na fórmula; em compostos n=log(M/C)/log(1+i).|Em simples, M=1200, C=1000 e i=4% ao mês: n=5 meses.|Converter tempo e taxa à mesma unidade.
+08|Contabilidade e fluxo de caixa|Documento > Registro > Balancete > Demonstrações > Decisão
+Patrimônio|Ativo representa recursos controlados; passivo obrigações presentes; PL é o residual A-P.|Ativo 500 mil e passivo 300 mil: PL 200 mil.|PL não é saldo de caixa.
+Débito e crédito|Ativos e despesas normalmente aumentam a débito; passivos, PL e receitas a crédito.|Compra à vista de material estocável: débito estoque, crédito caixa.|Débito não significa sempre perda.
+Partidas dobradas|Total debitado deve igualar total creditado em cada lançamento.|Compra a prazo de 500: débito estoque e crédito fornecedores.|Uma operação pode afetar mais de duas contas.
+Regime de competência|Reconhece efeitos econômicos quando ocorrem, não necessariamente quando há pagamento.|Venda a prazo gera receita e contas a receber antes do caixa.|Lucro e caixa são diferentes.
+Balanço patrimonial|Retrata posição financeira em determinada data, com ativo, passivo e PL.|Caixa, estoques e máquinas são ativos classificados conforme natureza e prazo.|Balanço é posição, DRE é desempenho no período.
+DRE|Apura resultado por receitas menos custos e despesas, com estrutura adequada.|Receita líquida 100, custo 60, despesas 25: resultado antes de outros efeitos=15.|Recebimentos não equivalem necessariamente a receitas.
+DFC direta|Apresenta recebimentos e pagamentos operacionais; separa atividades operacionais, investimento e financiamento.|Compra à vista de máquina é saída de investimento.|Depreciação não é saída de caixa.
+DFC indireta|Reconcilia lucro com caixa operacional ajustando itens sem caixa e capital de giro.|Lucro 100, depreciação 20, aumento de estoques 30, demais efeitos nulos: caixa operacional 90.|Aumento de contas a receber normalmente reduz caixa operacional na reconciliação.
+Orçamento e projeções|Orçamento organiza estimativas; fluxo projetado antecipa necessidades financeiras.|Saldo inicial 200, entradas 500, saídas 650: saldo final 50.|Projeção não é resultado realizado.
+Obrigações acessórias|Deveres instrumentais fiscais como escriturações e declarações, conforme enquadramento.|Empresa envia registros fiscais exigidos além de recolher tributo.|Obrigação acessória não é sinônimo de pagamento do imposto.
+09|Administração e recursos humanos|Planejar > Organizar > Dirigir > Controlar
+Funções administrativas|Planejamento define objetivos; organização distribui recursos; direção orienta pessoas; controle compara resultados e corrige desvios.|Gestor identifica meta não atingida e corrige processo.|Controle não é apenas punição.
+Recrutamento|Atrai candidatos; pode ser interno, externo ou misto.|Empresa divulga vaga aos colaboradores antes do mercado.|Recrutar não é escolher o candidato final.
+Seleção|Avalia aderência dos candidatos mediante critérios e instrumentos pertinentes.|Entrevista estruturada compara competências relevantes.|Não deve confundir afinidade pessoal com competência.
+Cargos e carreira|Cargo descreve responsabilidades; carreira organiza possibilidades de progressão.|Trilha de analista júnior, pleno e sênior explicita evolução.|Promoção vertical difere de movimentação lateral.
+Treinamento|Desenvolve capacidades para demandas atuais; desenvolvimento amplia potencial futuro; educação é formação mais ampla.|Operador aprende novo sistema em treinamento específico.|Treinar não é necessariamente promover.
+Desempenho|Define expectativas, acompanha resultados e fornece feedback para melhoria.|Meta de acurácia de 98% é comparada com resultado de 95%.|Avaliação deve considerar evidências e contexto.
+Competências|Integra conhecimentos, habilidades e atitudes mobilizados no trabalho.|Saber norma, executar procedimento e agir responsavelmente são elementos complementares.|Conhecimento isolado não garante competência.
+Feedback|Comunicação específica sobre comportamento e impacto, com orientação de melhoria.|Supervisor relata erro de conferência e combina ação corretiva.|Feedback não deve se resumir a julgamento pessoal.
+Benefícios|Compõem condições de trabalho e remuneração indireta, sujeitos a regras legais e políticas.|Vale-alimentação e assistência médica podem compor pacote de benefícios.|Benefícios não são todos obrigatórios nem todos salário.
+Relações de trabalho|Abrangem comunicação, direitos, deveres, negociação e ambiente laboral.|RH orienta gestores sobre acordos coletivos aplicáveis.|Norma interna não substitui legislação ou instrumento coletivo aplicável.
+10|SGI, qualidade e riscos|Planejar > Executar > Verificar > Agir
+SGI|Integra processos e controles de qualidade, ambiente e segurança e saúde ocupacional.|Uma auditoria integrada examina processos com requisitos comuns.|Integrar não significa eliminar requisitos específicos.
+ISO 9001|Sistema de gestão da qualidade, foco em processos, atendimento a requisitos e satisfação do cliente.|Uma empresa acompanha reclamações e conformidade de produtos.|Certificação do sistema não garante zero defeitos.
+ISO 14001|Sistema de gestão ambiental baseado em aspectos, impactos e atendimento a obrigações.|Uma operação identifica possíveis impactos de vazamentos.|Aspecto ambiental é elemento da atividade; impacto é alteração ambiental.
+ISO 45001|Sistema de gestão de saúde e segurança ocupacional.|Mapeia perigos e estabelece controles para trabalhadores.|Não se limita a entrega de EPIs.
+PDCA|Plan define objetivos; Do executa; Check verifica; Act atua para melhorar.|Após monitorar falhas, gestão padroniza solução eficaz.|Check não é a etapa de implementar ações.
+Auditoria interna|Processo organizado para obter evidências e avaliar critérios.|Auditor compara registros com procedimento aplicável.|Auditoria não é mera inspeção de produtos.
+Não conformidade|Descumprimento de requisito; correção elimina desvio observado; ação corretiva trata causa.|Trocar etiqueta errada corrige; mudar processo evita recorrência.|Correção e ação corretiva não são sinônimos.
+Prevenção|Pensamento baseado em riscos busca evitar desvios potenciais; normas modernas incorporam prevenção à gestão.|Identificar risco de falha antes de ocorrer e implantar controle.|Ação preventiva não exige falha já ocorrida.
+Risco|Efeito da incerteza sobre objetivos; matriz combina critérios de probabilidade e consequência.|Probabilidade 3 e impacto 4 geram escore 12 em matriz multiplicativa ilustrativa.|A escala depende do método escolhido.
+Melhoria contínua|Busca aperfeiçoamento recorrente, baseado em evidências.|Analisar causas com cinco porquês e testar melhoria.|Melhoria não se resume a uma grande mudança isolada.
+11|Patrimônio, manutenção e ESG|Cadastrar > Usar > Inspecionar > Manter > Baixar
+Controle patrimonial|Identifica, registra localização, responsabilidade e condição dos bens.|Equipamento recebe número patrimonial e responsável.|Inventário não é apenas cadastro inicial.
+Inventário|Confronta bens físicos com registros e investiga divergências.|Uma máquina registrada em setor diverso exige conciliação.|Diferença não autoriza baixa automática.
+Classificação de bens|Imobilizado inclui ativos tangíveis mantidos para uso por mais de um período, quando critérios atendidos.|Um equipamento de produção adquirido para uso duradouro pode ser imobilizado.|Mercadoria para revenda normalmente é estoque.
+Depreciação linear|Quota anual = (custo - residual)/vida útil estimada.|Máquina de 50 mil, residual 5 mil, vida 5 anos: 9 mil/ano.|Depreciação não equivale a desembolso.
+Avaliação patrimonial|Mensuração depende das regras contábeis aplicáveis, incluindo recuperação do valor quando pertinente.|Equipamento danificado pode requerer avaliação de perda recuperável.|Valor contábil não necessariamente coincide com preço de mercado.
+Gestão de ativos|Busca valor ao longo do ciclo de vida, equilibrando desempenho, custo e risco.|Comparar reparar ou substituir uma bomba considera vida útil e criticidade.|Comprar barato não garante menor custo total.
+Manutenção corretiva|Restaura função após falha, podendo ser planejada ou não.|Bomba que falhou é reparada.|Corretiva não é obrigatoriamente emergencial.
+Manutenção preventiva e preditiva|Preventiva ocorre por programação ou critérios predefinidos; preditiva usa condição e tendências para prever intervenção.|Troca mensal de filtro é preventiva; análise de vibração orienta preditiva.|Preditiva não é simplesmente calendário.
+Indicadores de manutenção|MTBF = tempo operacional/falhas; MTTR = tempo de reparo/número de reparos; disponibilidade simplificada = MTBF/(MTBF+MTTR).|MTBF 90 h e MTTR 10 h: disponibilidade 90%.|Indicadores dependem de definições e período.
+ESG|Ambiental monitora emissões e recursos; social, pessoas e segurança; governança, integridade e controles.|Taxa de acidentes é social; conselho independente é governança.|ESG não se restringe ao meio ambiente.
+12|Informática e Office|Entrada > Processamento > Memória > Armazenamento > Saída
+Hardware e software|Hardware é componente físico; software é conjunto de instruções e programas.|Teclado é hardware; editor de textos é software.|Sistema operacional também é software.
+Processador e memória|CPU executa instruções; RAM guarda dados temporários de trabalho; SSD armazena persistentemente.|Mais RAM pode ajudar multitarefa; SSD melhora acesso a arquivos.|RAM não substitui armazenamento permanente.
+Windows 11|Gerencia arquivos, processos, dispositivos e interface; Explorador organiza pastas.|Win+E abre Explorador; Ctrl+C copia e Ctrl+V cola.|Copiar difere de recortar (Ctrl+X).
+Arquivos e pastas|Extensão indica formato associado; caminho localiza arquivo; pasta organiza itens.|Relatorio.xlsx é tipicamente planilha do Excel.|Renomear extensão não converte conteúdo.
+Word|Estilos estruturam títulos; quebras de página controlam paginação; mala direta personaliza documentos.|Uma lista de colaboradores alimenta cartas individuais.|Quebra de página difere de sequência de Enter.
+Excel referências|A1 é relativa; $A$1 é absoluta; $A1 fixa coluna; A$1 fixa linha.|Copiar =B2*$E$1 para baixo torna B2 em B3, mantendo E1.|O cifrão fixa a parte imediatamente seguinte.
+Excel funções|SOMA totaliza; MÉDIA calcula média; SE testa condição; CONT.SE conta células por critério.|=SE(B2>=70;"Aprovado";"Rever") aplica uma condição.|CONT.SE conta ocorrências; SOMASE soma valores condicionais.
+Excel busca e filtros|PROCV procura na primeira coluna da matriz; PROCX permite busca mais flexível; filtros ocultam linhas não selecionadas.|Filtrar setor exibe apenas registros compatíveis.|Filtrar não apaga dados.
+PowerPoint|Slides organizam apresentação; transição atua entre slides; animação atua nos elementos.|Uma figura entra com animação e o slide troca com transição.|Não confunda os dois efeitos.
+Internet e intranet|Internet é rede global; intranet é rede interna com acesso controlado; navegador acessa páginas.|Portal interno de RH é exemplo de intranet.|Navegador não é mecanismo de busca.
+13|Segurança da informação e LGPD|Coletar > Usar > Proteger > Reter > Eliminar
+Confidencialidade|Restringe acesso autorizado à informação.|Folha salarial só é acessível a pessoas autorizadas.|Sigilo não é disponibilidade.
+Integridade|Preserva exatidão e completude contra alterações indevidas.|Hash e controle de versões ajudam detectar mudanças.|Dados disponíveis podem estar adulterados.
+Disponibilidade|Garante acesso quando necessário a usuários autorizados.|Redundância permite manter serviço após falha.|Backup sozinho não garante disponibilidade imediata.
+Malware|Vírus pode infectar arquivos; worm se propaga autonomamente; ransomware busca extorsão por bloqueio ou exposição de dados.|Arquivos são criptografados por ataque e criminoso exige pagamento.|Phishing é técnica de engano, não necessariamente malware.
+Phishing|Engana pessoas para obter dados ou induzir ações.|Mensagem falsa solicita senha por link.|HTTPS não garante que o site seja legítimo.
+Autenticação e acesso|MFA combina fatores distintos; menor privilégio concede apenas permissões necessárias.|Senha e aplicativo autenticador são fatores distintos.|Duas senhas não constituem dois fatores distintos.
+Backup|Cópias recuperáveis protegem contra perda; restauração precisa ser testada.|Regra 3-2-1: três cópias, duas mídias, uma fora do local.|Sincronização pode propagar exclusão e ransomware.
+LGPD dados|Dado pessoal refere-se a pessoa natural identificada ou identificável; sensível inclui saúde, biometria vinculada à pessoa e outras categorias legais.|CPF é pessoal; laudo médico é sensível.|Dados de empresa isoladamente não são dados pessoais.
+Agentes|Controlador decide sobre tratamento; operador trata dados em nome do controlador; titular é a pessoa natural.|RH define finalidade e fornecedor processa conforme instruções.|Encarregado não é sinônimo de controlador.
+Princípios e bases|Finalidade, adequação, necessidade, segurança e outros princípios orientam tratamento; consentimento é uma entre várias bases legais.|Dados estritamente necessários para cumprir obrigação legal podem ser tratados nessa base.|Consentimento não é sempre obrigatório; direitos do titular têm condições legais.
+14|Língua Portuguesa|Texto > Evidência > Relação > Alternativa
+Ideia central|É o núcleo temático que organiza argumentos e exemplos.|Relato de atrasos e causas pode defender integração logística.|Não confunda exemplo isolado com tese.
+Inferência|Conclusão sustentada por pistas do texto, ainda que não declarada literalmente.|Texto informa que atraso só caiu após integrar setores: integração contribuiu para o resultado.|Não acrescente opinião sem apoio.
+Coesão referencial|Retoma ou antecipa elementos por pronomes e expressões.|Maria recebeu a planilha e a conferiu; a retoma planilha.|Observe gênero, número e sentido.
+Conectivos|Expressam relações como causa, conclusão, oposição e concessão.|Embora haja atraso, o planejamento continua: concessão.|Embora não indica condição.
+Classes de palavras|Classificam vocábulos por função morfossintática e sentido.|Em entrega rápida, rápida é adjetivo; em chegou rapidamente, advérbio.|A classe pode depender do contexto.
+Concordância verbal|Verbo concorda em geral com sujeito; haver existencial e fazer temporal são impessoais.|Havia documentos; existiam documentos.|Haviam documentos, com sentido de existir, é inadequado.
+Concordância nominal|Determinantes/adjetivos concordam com substantivos conforme regras.|Seguem anexas as notas fiscais.|Em anexo é locução usualmente invariável.
+Crase|Fusão de preposição a e artigo a ou pronome compatível.|Dirigiu-se à área administrativa (ao setor).|Antes de verbo não há artigo.
+Pontuação|Vírgula organiza intercalações, enumeração, deslocamentos e certas orações.|Antony, confira o saldo: vírgula separa vocativo.|Não separe sujeito e verbo sem intercalação.
+Ortografia e semântica|Ortografia observa escrita padrão; significado é contextual.|Tráfego é circulação; tráfico refere-se a comércio, frequentemente ilícito.|Palavras parecidas não são sinônimas automaticamente.
+15|Matemática básica|Dados > Modelo > Cálculo > Verificação
+Conjuntos numéricos|Inteiros contêm naturais e negativos; racionais são quocientes de inteiros com denominador não nulo; reais incluem irracionais.|Raiz de 2 é real irracional.|Nem todo número real é racional.
+Razão e regra de três|Razões comparam grandezas; proporcionalidade direta ou inversa determina cálculo.|Dobrar trabalhadores de produtividade igual reduz à metade o tempo.|Não use proporção direta em relação inversa.
+Porcentagem|Fração por cem aplicada à base informada.|25% de 200=50.|Taxas sucessivas usam fatores.
+Função afim|f(x)=ax+b, gráfico reta, a taxa de variação.|Frete fixo 30 mais 2/km: f(x)=30+2x.|b não é inclinação.
+Equações|Igualdades com incógnitas; soluções respeitam domínio e condições.|2x+4=10 dá x=3.|Verifique raiz obtida.
+Exponenciais e logaritmos|Logaritmo é expoente que produz argumento na base.|log₂ 8=3.|Argumento real do log deve ser positivo.
+Combinatória|Permutação ordena todos; arranjo escolhe e ordena; combinação escolhe sem ordem.|Escolher 2 de 5 sem ordem resulta em 10.|Identifique se ordem importa.
+Probabilidade|Em casos equiprováveis, favoráveis divididos por possíveis.|Lançar dado honesto: número par tem chance 3/6.|Sem reposição muda o total.
+Estatística|Média, mediana, moda medem tendência; amplitude, variância e desvio padrão dispersão.|2, 3, 9: mediana 3, média 14/3.|Média é sensível a extremos.
+Geometria|Área mede superfície; volume capacidade espacial; perímetro contorno.|Retângulo 4×3 tem área 12 e perímetro 14.|Não confunda unidade quadrada e cúbica.

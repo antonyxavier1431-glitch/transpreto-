@@ -1,0 +1,16 @@
+import { createClient } from '@supabase/supabase-js';
+const config = window.ROTA_CONFIG || {};
+export const client = config.supabaseUrl && config.supabaseKey ? createClient(config.supabaseUrl,config.supabaseKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storageKey:'rota-auth-v1'}}):null;
+const GUEST='rota:guest:v1';
+const keyOf=id=>'rota:user:'+id+':v1';
+const load=k=>{try { return JSON.parse(localStorage.getItem(k)||'{}')||{} } catch {return {}}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+export class StudyStore {
+  constructor(notify){this.notify=notify;this.user=null;this.items=load(GUEST);this.status='Local';this.queue=Promise.resolve();this.generation=0;this.storageOk=true;this.ready=false;this.lastError='';this.pending={};}
+  read(key){return this.items[key]?.value}
+  get count(){return Object.keys(this.items).length}
+  set(key,kind,value){const row={item_key:key,kind,value,updated_at:new Date().toISOString()};this.items[key]=row;this.storageOk=save(this.user?keyOf(this.user.id):GUEST,this.items);if(this.user)this.enqueue([row]);this.notify?.();}
+  enqueue(rows){if(!this.user||!client||!rows.length)return;const uid=this.user.id,gen=this.generation;for(const row of rows)this.pending[row.item_key]=row;this.status='Sincronizando…';this.queue=this.queue.catch(()=>{}).then(async()=>{if(gen!==this.generation||this.user?.id!==uid)return;try{const list=Object.values(this.pending);if(!list.length)return;const {error}=await client.from('academy_activity').upsert(list.map(r=>({...r,user_id:uid})),{onConflict:'user_id,item_key'});if(error)throw error;if(gen===this.generation){for(const r of list)if(this.pending[r.item_key]?.updated_at===r.updated_at)delete this.pending[r.item_key];this.status='Sincronizado';this.lastError='';}}catch(e){if(gen===this.generation){this.status='Pendente';this.lastError=e.message||'Falha de conexão';}}finally{this.notify?.();}});}
+  async attach(user,mergeGuest=false){const token=++this.generation;const previous=this.user;this.user=user;this.pending={};if(!user){this.items=load(GUEST);this.status='Local';this.notify?.();return;}this.items=load(keyOf(user.id));const guest=mergeGuest&&!previous?load(GUEST):{};this.status='Sincronizando…';this.notify?.();try{const {data,error}=await client.from('academy_activity').select('item_key,kind,value,updated_at');if(error)throw error;if(token!==this.generation)return;const cloud=Object.fromEntries((data||[]).map(r=>[r.item_key,r]));const local=this.items;const merged={...cloud};for(const r of Object.values({...guest,...local}))if(!merged[r.item_key]||new Date(r.updated_at)>new Date(merged[r.item_key].updated_at))merged[r.item_key]=r;this.items=merged;this.storageOk=save(keyOf(user.id),merged);const missing=Object.values(merged).filter(r=>!cloud[r.item_key]||new Date(r.updated_at)>new Date(cloud[r.item_key].updated_at));this.status='Sincronizado';if(missing.length)this.enqueue(missing);if(mergeGuest&&Object.keys(guest).length)save(GUEST,{});}catch(e){if(token!==this.generation)return;this.status='Pendente';this.lastError=e.message||'Falha de conexão';}finally{this.notify?.();}}
+  retry(){if(this.user)this.attach(this.user,false); }
+}

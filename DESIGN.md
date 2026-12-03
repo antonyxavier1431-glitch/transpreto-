@@ -1,0 +1,2 @@
+# Design: Rota
+Visual editorial e SaaS de estudo profissional. Papel claro (#F6F7F3), tinta verde-petróleo (#142F30), verde profundo (#174E49), acento dourado (#D3A456), contraste legível, tipografia de sistema na navegação e serifada editorial nos títulos das aulas. Um painel de abertura com arte industrial, biblioteca em lista com progresso, leitura confortável de 68–72 caracteres por linha. Diagramas exatos em SVG; navegação familiar com sidebar no desktop e navegação compacta no celular. Controles nativos, foco visível e feedback explícito, sem animações obrigatórias.

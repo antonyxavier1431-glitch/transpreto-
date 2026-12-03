@@ -1,0 +1,150 @@
+01|A gestão logística limita-se à movimentação física realizada por transportadoras.
+01|O SCM desconsidera fornecedores externos e depende apenas da área de transporte.
+01|Reduzir o custo de cada departamento separadamente garante o menor custo total.
+01|Informações de pedidos circulam exclusivamente da origem para o destino.
+01|Efeito chicote significa que toda oscilação dos pedidos corresponde necessariamente a igual oscilação da demanda final.
+01|Logística verde só ocorre quando produtos são devolvidos por consumidores.
+01|Todo material retornado pela logística reversa deve obrigatoriamente ser reciclado.
+01|Rastreabilidade assegura a integridade dos dados mesmo com cadastro incorreto.
+01|RFID exige contato visual direto com cada etiqueta, exatamente como leitura óptica.
+01|Uma entrega completa, mas atrasada, é considerada sucesso no OTIF.
+02|O rodoviário é necessariamente o modal de menor custo em qualquer distância.
+02|O ferroviário tem flexibilidade de itinerário independente de trilhos.
+02|O aquaviário é sempre mais rápido do que o aéreo.
+02|Aéreo é o modal mais adequado para todo transporte de granéis pesados.
+02|Dutos podem alterar livremente o itinerário sem infraestrutura adicional.
+02|A antiga diferença conceitual de intermodalidade foi eliminada simplesmente porque a lei anterior foi revogada.
+02|Multimodalidade exige que o OTM seja dono de todos os veículos utilizados.
+02|ANTAQ regula exclusivamente tráfego aéreo.
+02|Para comparar modais basta comparar o frete contratado, independentemente de transbordo e estoques.
+02|Embalagem segura elimina as demais exigências para carga perigosa.
+03|Peças de manutenção armazenadas para uso interno são obrigatoriamente produtos acabados destinados à venda.
+03|Estoque de segurança é a quantidade que deve ser totalmente consumida em toda reposição normal.
+03|Ponto de pedido é igual ao tamanho do lote, independentemente do prazo de reposição.
+03|O custo de manter estoque de ciclo diminui continuamente quando o lote cresce.
+03|O giro anual pode ser obtido dividindo o estoque médio pelo consumo anual.
+03|Cobertura mede frequência de renovação no período, não duração do saldo.
+03|Classe A representa sempre os itens de maior quantidade física, mesmo quando critério é valor anual.
+03|Na revisão periódica, o pedido é emitido necessariamente no instante em que a posição atinge o ponto de pedido.
+03|Fill rate e serviço de ciclo são necessariamente a mesma porcentagem.
+03|RFID e WMS tornam desnecessária qualquer contagem física de divergências.
+04|O almoxarifado tem como única função entregar produtos finais diretamente aos consumidores.
+04|Recebimento correto deve sempre registrar a quantidade constante da nota, mesmo se a física for diferente.
+04|Bloquear corredores para ampliar ocupação do armazém é sempre um ganho de eficiência.
+04|Endereçamento dinâmico dispensa registro de localização.
+04|FEFO deve priorizar a data de recebimento em vez da validade.
+04|Cross-docking pressupõe permanência prolongada do material em estoque.
+04|A escolha de equipamento deve ignorar capacidade e compatibilidade da carga.
+04|Um equipamento automatizado não precisa de manutenção ou avaliação de risco.
+04|Embalagem primária é sempre aquela mais externa, usada para unitizar cargas.
+04|Unitização elimina a necessidade de avaliar estabilidade e compatibilidade.
+05|A menor cotação de preço sempre é melhor aquisição, ainda que haja reprovação técnica.
+05|O planejamento da compra começa somente após a entrega.
+05|Um gasto previsto no orçamento dispensa todas as aprovações aplicáveis.
+05|Centralização das compras implica necessariamente decisões independentes de cada filial.
+05|Selecionar fornecedor na contratação torna desnecessário avaliar seu desempenho posterior.
+05|Propostas com condições diferentes devem ser comparadas apenas pelo preço nominal.
+05|Negociar permite mudar informalmente requisitos previamente estabelecidos em procedimento público.
+05|TCO considera somente aquisição, não operação, manutenção ou descarte.
+05|Concentrar pedido, aprovação e pagamento em uma pessoa é sempre controle mais robusto.
+05|Uma taxa de pontualidade é válida independentemente de período e denominador.
+06|Toda empresa estatal aplica automaticamente a Lei 14.133 como seu regime geral de licitação.
+06|A regra geral da Lei 13.303 exclui totalmente a necessidade de licitação.
+06|Inexigibilidade ocorre quando competição é ampla e viável, apenas porque contratar diretamente é conveniente.
+06|A Lei 13.303 admite somente menor preço como critério de julgamento.
+06|Habilitação nunca pode ser antecipada sob a Lei 13.303, mesmo diante das condições do art. 51.
+06|Contratos da estatal podem ser alterados unilateralmente sem restrição legal.
+06|Convite e tomada de preços integram as modalidades previstas no art. 28 da Lei 14.133.
+06|Fiscal de contrato pode alterar objeto verbalmente por conta própria.
+06|Aditivo contratual permite desfigurar objeto original sem observar hipóteses legais.
+06|A assinatura digital extingue a necessidade de manter evidências e fiscalizar a execução.
+07|Para calcular 15% de um valor, multiplica-se por 15 sem converter o percentual.
+07|A variação percentual deve sempre dividir a diferença pelo valor final.
+07|Aumento de 20% e desconto posterior de 20% retornam sempre ao valor inicial.
+07|Juros simples incidem a cada período sobre todo saldo atualizado.
+07|Juros compostos podem ser calculados sempre por C×i×n.
+07|Taxas mensais e anuais compostas equivalentes são sempre obtidas multiplicando por 12.
+07|No desconto comercial simples, o cálculo por fora usa como base apenas o valor atual.
+07|No desconto racional simples calcula-se o juro usando nominal como base inicial.
+07|Valor presente de montante futuro a juros positivos é obtido multiplicando pelo fator de capitalização.
+07|Pode-se usar prazo em anos com taxa mensal sem converter unidades.
+08|Patrimônio líquido é, por definição, o montante de dinheiro em caixa.
+08|Ativos aumentam normalmente a crédito e despesas a crédito.
+08|Partidas dobradas permitem que débitos e créditos totais de um lançamento sejam desiguais.
+08|Pelo regime de competência, toda receita só é reconhecida no recebimento.
+08|Balanço patrimonial mede apenas resultado econômico acumulado em um período.
+08|Para apurar resultado na DRE, basta somar todos os recebimentos e subtrair todos os pagamentos.
+08|Compra de máquina à vista é necessariamente fluxo operacional.
+08|Aumento de contas a receber tende a aumentar o caixa operacional na reconciliação indireta, tudo mais constante.
+08|Fluxo de caixa projetado é registro definitivo de transações já realizadas.
+08|Obrigação acessória identifica exclusivamente pagamento de imposto, não declarações.
+09|Controle administrativo se limita à imposição de punições.
+09|Recrutamento é decisão final de seleção de candidato.
+09|Seleção deve escolher por afinidade pessoal em vez dos requisitos do cargo.
+09|Progressão horizontal significa obrigatoriamente assumir cargo hierarquicamente superior.
+09|Treinamento e desenvolvimento possuem sempre propósito e horizonte idênticos.
+09|Avaliação de desempenho deve ignorar evidências observáveis.
+09|Conhecimento teórico isolado comprova sempre competência no trabalho.
+09|Feedback eficaz deve atacar a personalidade do colaborador.
+09|Todo benefício oferecido no mercado é legalmente obrigatório a todas as empresas.
+09|Políticas internas podem afastar livremente obrigações legais e coletivas aplicáveis.
+10|SGI elimina requisitos específicos dos sistemas que integra.
+10|Certificação ISO 9001 garante que nenhum produto apresentará defeito.
+10|Aspecto ambiental e impacto ambiental são exatamente o mesmo fenômeno.
+10|ISO 45001 limita-se a distribuir equipamentos de proteção individual.
+10|Check é a etapa de executar o plano pela primeira vez.
+10|Auditoria interna dispensa critérios e evidências documentadas.
+10|Correção e ação corretiva sempre são a mesma providência.
+10|Orientação preventiva só é possível após a ocorrência de uma falha.
+10|A pontuação de risco é uma unidade física universal, independentemente dos critérios.
+10|Melhoria contínua exige uma grande mudança única, sem acompanhamento posterior.
+11|O controle patrimonial encerra-se definitivamente após cadastro do bem.
+11|Qualquer divergência constatada em inventário autoriza baixa automática sem investigação.
+11|Máquina durável mantida para uso deve ser classificada necessariamente como mercadoria de revenda.
+11|Depreciação linear utiliza custo integral mesmo quando há valor residual definido.
+11|Valor contábil representa sempre preço de mercado.
+11|Gestão de ativos deve escolher apenas pelo menor preço de aquisição.
+11|Manutenção corretiva é executada necessariamente antes de qualquer falha.
+11|Preditiva significa substituir componentes apenas em datas fixadas, sem observar condição.
+11|MTTR mede tempo médio de funcionamento entre falhas.
+11|Indicadores ESG tratam exclusivamente de emissão de gases, sem temas sociais ou governança.
+12|Sistema operacional é um componente físico de hardware.
+12|RAM mantém permanentemente todos os dados após desligamento, sem energia.
+12|Ctrl+X é o atalho usual de copiar, com preservação obrigatória da origem ao colar.
+12|Renomear .docx para .xlsx transforma conteúdo em planilha.
+12|Quebras de página devem ser feitas exclusivamente por sucessivos Enter, sem recurso próprio do Word.
+12|A referência $A$1 altera linha e coluna quando a fórmula é copiada.
+12|CONT.SE soma valores monetários correspondentes ao critério, independentemente da quantidade de células.
+12|Filtrar uma planilha elimina definitivamente linhas ocultadas.
+12|Transição do PowerPoint só movimenta objetos dentro de um slide, nunca entre slides.
+12|Intranet é necessariamente aberta a todos os usuários da internet.
+13|Confidencialidade exige acesso livre por qualquer pessoa.
+13|Integridade é a disponibilidade dos dados mesmo se adulterados.
+13|Disponibilidade significa apenas impedir leitura por pessoas não autorizadas.
+13|Worm não consegue se propagar por redes sem ser copiado manualmente.
+13|Phishing exige necessariamente instalar malware no dispositivo da vítima.
+13|Digitar duas senhas diferentes caracteriza sempre MFA.
+13|Sincronização é sempre suficiente para restaurar versões após ransomware.
+13|Todo dado de saúde associado a pessoa identificada é dado pessoal comum não sensível.
+13|Operador define necessariamente todas as finalidades do tratamento independentemente do controlador.
+13|Consentimento do titular é a única base legal possível na LGPD.
+14|Ideia central é sempre o primeiro exemplo concreto apresentado, independentemente do texto.
+14|Uma inferência pode contradizer explicitamente o texto, desde que corresponda à opinião do candidato.
+14|Pronomes de retomada jamais dependem do contexto para identificar referente.
+14|Embora é um conector exclusivamente conclusivo.
+14|Advérbio e adjetivo exercem obrigatoriamente a mesma função.
+14|Haver existencial concorda no plural com o termo que indica aquilo que existe.
+14|Adjetivos nunca flexionam em número para concordar com substantivos.
+14|Deve-se usar crase antes de todo verbo no infinitivo.
+14|A vírgula deve sempre separar o sujeito de seu verbo.
+14|Toda palavra com escrita semelhante a outra possui o mesmo sentido.
+15|Todos os números reais são obrigatoriamente racionais.
+15|Dobrar trabalhadores de produtividade constante sempre dobra o prazo para a mesma tarefa.
+15|Aumentar 20% e reduzir 20% equivale sempre a voltar ao valor inicial.
+15|Em f(x)=ax+b, b é necessariamente a inclinação da reta.
+15|Não é necessário verificar condições de domínio de uma equação.
+15|O logaritmo real de um número negativo é definido para qualquer base real positiva diferente de 1.
+15|Combinação simples é usada quando a ordem dos escolhidos sempre importa.
+15|Em sorteios sem reposição, o total de elementos possíveis permanece invariável após cada retirada.
+15|Mediana é obtida necessariamente somando todos os valores e dividindo pela quantidade.
+15|Área e volume utilizam sempre a mesma dimensão e unidade.

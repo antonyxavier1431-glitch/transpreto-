@@ -1,0 +1,2 @@
+# Rota — estudo para concurso
+Portal de estudo independente destinado à reta final do concurso Transpetro 2026, Administração e Controle. A tarefa principal é aprender conteúdo, recuperar conceitos de memória, praticar questões contextualizadas e revisar erros. Acesso convidado sem bloqueios; autenticação e sincronização opcionais quando o projeto Supabase estiver configurado. Não reproduz plataforma de terceiros nem sugere ser oficial.
