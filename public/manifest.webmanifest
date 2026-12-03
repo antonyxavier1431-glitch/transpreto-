@@ -1,0 +1,51 @@
+{
+  "id": "/",
+  "name": "Rota — Transpetro 2026",
+  "short_name": "Rota",
+  "description": "Revisão para Administração e Controle: aulas, questões, flashcards, simulados e progresso.",
+  "lang": "pt-BR",
+  "start_url": "/#home",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6F2",
+  "theme_color": "#174E49",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Continuar estudando",
+      "short_name": "Estudar",
+      "url": "/#home"
+    },
+    {
+      "name": "Resolver questões",
+      "short_name": "Questões",
+      "url": "/#quiz"
+    },
+    {
+      "name": "Revisar flashcards",
+      "short_name": "Flashcards",
+      "url": "/#flashcards"
+    }
+  ]
+}

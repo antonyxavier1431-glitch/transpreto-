@@ -13,6 +13,10 @@ npx serve dist
 
 O Netlify usa `npm test && npm run build`, pasta `dist`. O conteúdo está em `src/base.txt`, `src/deep.txt`, `src/traps.txt` e `src/cases.txt`; execute `python build-content.py` para regenerar a base de questões e aulas. O site não depende de chamadas a IA para funcionar.
 
+## Instalação como aplicativo
+
+O site é um PWA instalável. O manifesto, os ícones e o service worker são copiados de `public/` para `dist/` durante o build. O app pré-carrega a interface e as ilustrações para abrir sem internet; login e sincronização continuam dependendo de conexão. No Android e no computador, use **Instalar aplicativo** dentro da Rota. No iPhone, abra no Safari e use **Compartilhar > Adicionar à Tela de Início**.
+
 ## Autenticação e dados
 
 O cliente Supabase está configurado para o projeto dedicado `zanppeatgoezatuknwyt`, com chave **publicável** (não é service role). O SQL versionado em `supabase/migrations` cria `academy_activity`, restringindo cada registro ao usuário autenticado via RLS. Sem login, o progresso fica no navegador. Ao entrar, estados locais e remotos são conciliados por item e data; novas ações são sincronizadas.
