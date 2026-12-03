@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rota-transpetro-v2';
+const CACHE_NAME = 'rota-transpetro-v3-lessons';
 const APP_SHELL = [
   '/',
   '/index.html',
@@ -15,7 +15,10 @@ const APP_SHELL = [
   '/assets/modais.webp',
   '/assets/warehouse.webp',
   '/assets/accounting.webp',
-  '/assets/maintenance.webp'
+  '/assets/maintenance.webp',
+  '/assets/people.webp',
+  '/assets/contracts.webp',
+  '/assets/technology.webp'
 ];
 
 self.addEventListener('install', event => {

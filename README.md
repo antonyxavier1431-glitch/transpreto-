@@ -1,6 +1,10 @@
 # Rota — Transpetro 2026
 
-Plataforma de estudo independente para Administração e Controle, com 15 disciplinas (13 específicas, Português e Matemática), 76 aulas, 150 fichas conceituais, 300 questões autorais, flashcards, revisão de erros e 6 simuladores.
+Plataforma de estudo independente para Administração e Controle: 13 disciplinas específicas, 68 aulas com definição, funcionamento, exemplo explicado, diferenças, mapa mental visual e recuperação ativa; 130 fichas conceituais, 260 questões autorais, flashcards, revisão de erros e 6 simuladores. Português e Matemática básica não são exibidos nesta edição. Matemática financeira integra o conteúdo específico.
+
+As ampliações autorais ficam em `src/teaching.js`; o leitor e mapas fotográficos responsivos, em `src/lesson-reader.js`. `src/deep.txt` mantém as regras e fórmulas de revisão e `build-content.py` regenera os módulos básicos sem substituir o currículo curado. Os índices das 68 aulas específicas foram preservados para manter o progresso. O tema escuro é padrão para novos acessos, com texto branco. O tema claro continua selecionável.
+
+Novos contextos visuais gerados: `public/assets/people.webp` (equipe e treinamento), `contracts.webp` (comparação de propostas e documentos) e `technology.webp` (estação de trabalho e segurança). Prompts: fotografia editorial de equipe de RH em escritório industrial; fotografia editorial de análise de contratos e compras; fotografia editorial de estação de trabalho e chave de segurança. Geração pelo recurso integrado, sem texto técnico incorporado às imagens. Conceitos dos mapas usam texto HTML acessível e independente da fotografia.
 
 ## Desenvolvimento
 

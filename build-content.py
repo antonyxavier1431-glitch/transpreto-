@@ -69,5 +69,6 @@ for m,(cat,desc,icon,priority) in zip(groups,meta):
 d=src/'modules'; d.mkdir(exist_ok=True)
 for m in groups:
  (d/(m['id']+'.js')).write_text('export default '+json.dumps(m,ensure_ascii=False,separators=(',',':'))+';\n')
-(src/'curriculum.js').write_text('\n'.join(f'import m{m["id"]} from "./modules/{m["id"]}.js";' for m in groups)+'\nexport const modules = ['+','.join('m'+m['id'] for m in groups)+'];\n')
+# curriculum.js is curated: specific-only scope and additional technical references.
+# Preserve it when regenerating raw module data.
 print('Módulos:',len(groups),'Conceitos:',sum(len(m['concepts']) for m in groups),'Aulas:',sum(len(m['lessons']) for m in groups),'Questões:',sum(len(m['questions']) for m in groups))
