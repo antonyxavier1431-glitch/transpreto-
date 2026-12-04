@@ -65,4 +65,7 @@ body::before{content:"";position:fixed;z-index:60;top:0;left:0;right:0;height:en
 .recall summary{cursor:pointer;font-weight:700;color:var(--primary);padding:12px 0;min-height:44px}
 .lesson-practice{padding:22px;border-radius:12px;background:var(--tint);margin:28px 0}
 .lesson-practice p{margin:10px 0 18px}.lesson-practice .btn{margin:0 8px 8px 0}
+.feynman-box{margin:38px 0 12px;padding:25px 27px;border:1px solid #c79b2f;border-left:6px solid #e0b83f;border-radius:12px;background:#fff4bd;color:#263d34;box-shadow:0 5px 18px #b9902522;scroll-margin-top:100px}
+.feynman-box h2{color:#173f34;margin:7px 0 12px}.feynman-box p{color:#263d34!important;line-height:1.8}.feynman-label{font-size:11px;letter-spacing:.1em;font-weight:800;color:#745316}.feynman-box .acronym{background:#ffe27a}.feynman-action{margin-top:17px;padding:13px 15px;border-radius:8px;background:#ffdf70;color:#4b3811;font-size:14px}
+[data-theme=dark] .feynman-box{background:#f7df78;color:#1d342b}.feynman-box .feynman-action{background:#edc95b}
 @media(max-width:740px){.lesson-text .teaching-section p{font-size:16px;line-height:1.85}.teaching-section h2{font-size:20px}.map-branches{grid-template-columns:1fr;padding:18px;gap:13px}.map-branches li{min-height:64px}.map-photo{height:140px}.map-center{font-size:18px}.worked-example,.recall{padding:17px}.lesson-practice .btn{width:100%}}
