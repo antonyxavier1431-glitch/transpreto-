@@ -41,6 +41,9 @@ body::before{content:"";position:fixed;z-index:60;top:0;left:0;right:0;height:en
 /* Leitura longa: texto branco sobre verde escuro, mapas com texto real. */
 [data-theme=dark] .lesson-article p,[data-theme=dark] .lesson-article h1,[data-theme=dark] .lesson-article h2,[data-theme=dark] .lesson-article h3,[data-theme=dark] .lesson-article summary{color:#fff}
 .lesson-outline{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 32px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.acronym{display:inline;border-radius:4px;padding:1px 4px;background:#f4d878;color:#203b32;text-decoration:underline;text-decoration-color:#bb8b20;text-decoration-thickness:2px;text-underline-offset:2px;font-weight:600}
+.acronym span{font-weight:500}
+[data-theme=dark] .acronym{background:#d8b85d;color:#102a21;box-shadow:0 0 0 1px #f0d98a55}
 .lesson-outline a{padding:7px 10px;border:1px solid var(--line);border-radius:7px;font-size:12px;color:var(--ink)}
 .teaching-section{margin:34px 0;scroll-margin-top:100px}
 .teaching-section h2{font-family:var(--system);font-size:22px;line-height:1.35;margin-bottom:15px;letter-spacing:-.015em}
